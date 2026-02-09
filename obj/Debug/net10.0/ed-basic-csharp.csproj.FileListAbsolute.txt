@@ -1,0 +1,14 @@
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\bin\Debug\net10.0\ed-basic-csharp.exe
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\bin\Debug\net10.0\ed-basic-csharp.deps.json
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\bin\Debug\net10.0\ed-basic-csharp.runtimeconfig.json
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\bin\Debug\net10.0\ed-basic-csharp.dll
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\bin\Debug\net10.0\ed-basic-csharp.pdb
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\ed-basic-csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\ed-basic-csharp.AssemblyInfoInputs.cache
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\ed-basic-csharp.AssemblyInfo.cs
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\ed-basic-csharp.csproj.CoreCompileInputs.cache
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\ed-basic-csharp.dll
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\refint\ed-basic-csharp.dll
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\ed-basic-csharp.pdb
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\ed-basic-csharp.genruntimeconfig.cache
+C:\Users\garyl\OneDrive\Documents\GitHub\ed-basic-csharp\obj\Debug\net10.0\ref\ed-basic-csharp.dll
